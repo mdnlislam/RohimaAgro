@@ -12,8 +12,9 @@ export const site = {
   url: "https://rohimaagro.com",
   phone: "01736126730",
   whatsapp: "8801XXXXXXXXX", // দেশের কোড সহ, + ছাড়া
+  chatBotId: "6b2a751c525db92efcb73062", // ChatNinjas মেসেজিং বট আইডি
   email: "nurulisla@gmail.com",
-  facebook: "https://facebook.com/",
+  facebook: "https://www.facebook.com/share/r/1HPadP3ALx/",
   address: "গ্রাম: গোঁহাত্রা, উপজেলা: গোপালপুর, জেলা: টাঙ্গাইল, বাংলাদেশ",
   // গুগল ম্যাপে খামারের লোকেশন সার্চ করে এখানে লিখুন (ম্যাপ এটা দিয়ে দেখাবে)
   mapQuery: "Bangladesh",

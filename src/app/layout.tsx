@@ -4,6 +4,7 @@ import { FARM_NAME, FARM_TAGLINE, site } from "@/config/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import ChatWidget from "@/components/ChatWidget";
 import "./globals.css";
 
 const bangla = Hind_Siliguri({
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppFloat />
+        <ChatWidget />
       </body>
     </html>
   );
