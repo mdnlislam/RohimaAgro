@@ -4,11 +4,16 @@ import Script from "next/script";
 import { site } from "@/config/site";
 
 // উইজেটের পপআপ ৬৪০px উঁচু, তাই ছোট স্ক্রিনে উপরের অংশ কেটে যায়।
-// নিচের ৯২px (বাটন) ও উপরের ৮৮px (হেডার) বাদ দিয়ে উচ্চতা ঠিক করা হলো। মোবাইলে ফুল-স্ক্রিনই থাকে।
+// নিচের ১৫২px (বাটন) ও উপরের ৮৮px (হেডার) বাদ দিয়ে উচ্চতা ঠিক করা হলো। মোবাইলে ফুল-স্ক্রিনই থাকে।
+// নিচের কোণে Netlify-র লোগো বসে, তাই বাটন ৮০px উপরে (WhatsAppFloat-এর bottom-20 এর সমান)।
 const panelCss = `
+.cn-launcher {
+  bottom: 80px !important;
+}
 @media (min-width: 641px) {
   .cn-panel {
-    height: min(560px, calc(100dvh - 180px)) !important;
+    bottom: 152px !important;
+    height: min(560px, calc(100dvh - 240px)) !important;
     max-height: none !important;
   }
 }`;
